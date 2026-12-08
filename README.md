@@ -35,6 +35,8 @@ $env:DISPATCH_TODAY = "2026-12-08"        # demo data is for 2026-12-09; this ke
 python -m uvicorn dispatch.app:app --port 8000
 ```
 
+**Hosted demo:** `render.yaml` deploys this repo to Render's free plan (Dashboard → New → Blueprint → this repo). The free plan sleeps when idle (first visit takes about 30 s), and its database is wiped on every restart, so it starts empty: send the demo requests to the hosted URL to fill it.
+
 | URL | What it is |
 |---|---|
 | `GET /` | Home page: today's counts and links to every screen (a nav bar is on every HTML page) |
