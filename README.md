@@ -76,8 +76,8 @@ scripts/race_demo.py           two simultaneous HTTP requests for one technician
 scripts/show_sql.py            prints sql/reconciliation.sql results
 sample_data/              requests_2026-12-09.json (51 requests), demo_*.json, simulation_output.txt
 tests/test_router.py      23 tests
-docs/Pilot_Pack.pdf       two-page Pilot Pack (workflow, metric, frontline guide); source: docs/pilot_pack.html
-docs/VIDEO_SCRIPT.md      the three-minute demo, step by step
+docs/Pilot_Pack.pdf       two-page Pilot Pack (workflow, metric, frontline guide)
+render.yaml               Render blueprint for the hosted demo
 ```
 
 ## Routing rules
