@@ -1,0 +1,461 @@
+[
+  {
+    "request_id": "WEB-20261209-020",
+    "customer_name": "Om C.",
+    "customer_phone": "9867146759",
+    "issue_type": "freezer",
+    "zip": "560062",
+    "requested_date": "2026-12-09",
+    "requested_slot": "09-11"
+  },
+  {
+    "request_id": "WEB-20261209-016",
+    "customer_name": "Bina C.",
+    "customer_phone": "9897998874",
+    "issue_type": "microwave",
+    "zip": "560059",
+    "requested_date": "2026-12-09",
+    "requested_slot": "16-18"
+  },
+  {
+    "request_id": "WEB-20261209-012",
+    "customer_name": "Tara G.",
+    "customer_phone": "9873087744",
+    "issue_type": "refrigerator",
+    "zip": "560062",
+    "requested_date": "2026-12-09",
+    "requested_slot": "11-13"
+  },
+  {
+    "request_id": "WEB-20261209-032",
+    "customer_name": "Om C.",
+    "customer_phone": "9830654844",
+    "issue_type": "microwave",
+    "zip": "560067",
+    "requested_date": "2026-12-09",
+    "requested_slot": "11-13"
+  },
+  {
+    "request_id": "WEB-20261209-046",
+    "customer_name": "Fatima B.",
+    "customer_phone": "9818110255",
+    "issue_type": "Water Heater",
+    "zip": "560093",
+    "requested_date": "2026-12-09",
+    "requested_slot": "11-13"
+  },
+  {
+    "request_id": "WEB-20261209-043",
+    "customer_name": "Joel H.",
+    "customer_phone": "+91 98289 09714",
+    "issue_type": "DRYER",
+    "zip": "560091",
+    "requested_date": "2026-12-09",
+    "requested_slot": "14-16"
+  },
+  {
+    "request_id": "WEB-20261209-005",
+    "customer_name": "Kavya D.",
+    "customer_phone": "9863313617",
+    "issue_type": "ac",
+    "zip": "560045",
+    "requested_date": "2026-12-09",
+    "requested_slot": "14-16"
+  },
+  {
+    "request_id": "WEB-20261209-006",
+    "customer_name": "Manoj B.",
+    "customer_phone": "9855686986",
+    "issue_type": "washer",
+    "zip": "560072",
+    "requested_date": "2026-12-09",
+    "requested_slot": "14-16"
+  },
+  {
+    "request_id": "WEB-20261209-009",
+    "customer_name": "Manoj H.",
+    "customer_phone": "9825629378",
+    "issue_type": "ac",
+    "zip": "560065",
+    "requested_date": "2026-12-09",
+    "requested_slot": "16-18"
+  },
+  {
+    "request_id": "WEB-20261209-015",
+    "customer_name": "Manoj G.",
+    "customer_phone": "9837183296",
+    "issue_type": "ac",
+    "zip": "560035",
+    "requested_date": "2026-12-09",
+    "requested_slot": "09-11"
+  },
+  {
+    "request_id": "WEB-20261209-050",
+    "customer_name": "Hari A.",
+    "customer_phone": "",
+    "issue_type": "washer",
+    "zip": "560013",
+    "requested_date": "2026-12-09",
+    "requested_slot": "14-16"
+  },
+  {
+    "request_id": "WEB-20261209-013",
+    "customer_name": "Divya H.",
+    "customer_phone": "9873002611",
+    "issue_type": "freezer",
+    "zip": "560070",
+    "requested_date": "2026-12-09",
+    "requested_slot": "14-16"
+  },
+  {
+    "request_id": "WEB-20261209-040",
+    "customer_name": "Fatima F.",
+    "customer_phone": "9879703978",
+    "issue_type": "dishwasher",
+    "zip": "560057",
+    "requested_date": "2026-12-09",
+    "requested_slot": "09-11"
+  },
+  {
+    "request_id": "WEB-20261209-035",
+    "customer_name": "Bina A.",
+    "customer_phone": "9870642368",
+    "issue_type": "dryer",
+    "zip": "560025",
+    "requested_date": "2026-12-09",
+    "requested_slot": "16-18"
+  },
+  {
+    "request_id": "WEB-20261209-003",
+    "customer_name": "Sana H.",
+    "customer_phone": "9842203407",
+    "issue_type": "washer",
+    "zip": "560079",
+    "requested_date": "2026-12-09",
+    "requested_slot": "09-11"
+  },
+  {
+    "request_id": "WEB-20261209-027",
+    "customer_name": "Carl G.",
+    "customer_phone": "9899731916",
+    "issue_type": "refrigerator",
+    "zip": "560018",
+    "requested_date": "2026-12-09",
+    "requested_slot": "14-16"
+  },
+  {
+    "request_id": "WEB-20261209-034",
+    "customer_name": "Ravi G.",
+    "customer_phone": "9814583896",
+    "issue_type": "refrigerator",
+    "zip": "560083",
+    "requested_date": "2026-12-09",
+    "requested_slot": "11-13"
+  },
+  {
+    "request_id": "WEB-20261209-007",
+    "customer_name": "Joel H.",
+    "customer_phone": "9828909714",
+    "issue_type": "dryer",
+    "zip": "560091",
+    "requested_date": "2026-12-09",
+    "requested_slot": "14-16"
+  },
+  {
+    "request_id": "WEB-20261209-037",
+    "customer_name": "Fatima C.",
+    "customer_phone": "9862341080",
+    "issue_type": "ac",
+    "zip": "560055",
+    "requested_date": "2026-12-09",
+    "requested_slot": "16-18"
+  },
+  {
+    "request_id": "WEB-20261209-018",
+    "customer_name": "Qadir H.",
+    "customer_phone": "9868281295",
+    "issue_type": "oven",
+    "zip": "560085",
+    "requested_date": "2026-12-09",
+    "requested_slot": "09-11"
+  },
+  {
+    "request_id": "WEB-20261209-001",
+    "customer_name": "Divya F.",
+    "customer_phone": "9877446522",
+    "issue_type": "oven",
+    "zip": "560083",
+    "requested_date": "2026-12-09",
+    "requested_slot": "09-11"
+  },
+  {
+    "request_id": "WEB-20261209-041",
+    "customer_name": "Ravi G.",
+    "customer_phone": "+91 98145 83896",
+    "issue_type": "REFRIGERATOR",
+    "zip": "560083",
+    "requested_date": "2026-12-09",
+    "requested_slot": "11-13"
+  },
+  {
+    "request_id": "WEB-20261209-011",
+    "customer_name": "Sana D.",
+    "customer_phone": "9827313932",
+    "issue_type": "washer",
+    "zip": "560091",
+    "requested_date": "2026-12-09",
+    "requested_slot": "09-11"
+  },
+  {
+    "request_id": "WEB-20261209-048",
+    "customer_name": "Kavya C.",
+    "customer_phone": "9845011808",
+    "issue_type": "ac",
+    "zip": "56A01",
+    "requested_date": "2026-12-09",
+    "requested_slot": "09-11"
+  },
+  {
+    "request_id": "WEB-20261209-029",
+    "customer_name": "Manoj A.",
+    "customer_phone": "9824245056",
+    "issue_type": "ac",
+    "zip": "560010",
+    "requested_date": "2026-12-09",
+    "requested_slot": "09-11"
+  },
+  {
+    "request_id": "WEB-20261209-031",
+    "customer_name": "Kavya E.",
+    "customer_phone": "9870416819",
+    "issue_type": "ac",
+    "zip": "560016",
+    "requested_date": "2026-12-09",
+    "requested_slot": "16-18"
+  },
+  {
+    "request_id": "WEB-20261209-036",
+    "customer_name": "Anil C.",
+    "customer_phone": "9896657987",
+    "issue_type": "oven",
+    "zip": "560028",
+    "requested_date": "2026-12-09",
+    "requested_slot": "11-13"
+  },
+  {
+    "request_id": "WEB-20261209-051",
+    "customer_name": "Kavya H.",
+    "customer_phone": "9891504394",
+    "issue_type": "dryer",
+    "zip": "560084",
+    "requested_date": "2026-12-01",
+    "requested_slot": "09-11"
+  },
+  {
+    "request_id": "WEB-20261209-047",
+    "customer_name": "Divya F.",
+    "customer_phone": "9847149597",
+    "issue_type": "oven",
+    "zip": "560199",
+    "requested_date": "2026-12-09",
+    "requested_slot": "14-16"
+  },
+  {
+    "request_id": "WEB-20261209-042",
+    "customer_name": "Qadir H.",
+    "customer_phone": "+91 98682 81295",
+    "issue_type": "OVEN",
+    "zip": "560085",
+    "requested_date": "2026-12-09",
+    "requested_slot": "09-11"
+  },
+  {
+    "request_id": "WEB-20261209-010",
+    "customer_name": "Manoj E.",
+    "customer_phone": "9866366902",
+    "issue_type": "microwave",
+    "zip": "560062",
+    "requested_date": "2026-12-09",
+    "requested_slot": "09-11"
+  },
+  {
+    "request_id": "WEB-20261209-022",
+    "customer_name": "Elan H.",
+    "customer_phone": "9811883416",
+    "issue_type": "washer",
+    "zip": "560001",
+    "requested_date": "2026-12-09",
+    "requested_slot": "16-18"
+  },
+  {
+    "request_id": "WEB-20261209-038",
+    "customer_name": "Carl G.",
+    "customer_phone": "9850924228",
+    "issue_type": "refrigerator",
+    "zip": "560045",
+    "requested_date": "2026-12-09",
+    "requested_slot": "11-13"
+  },
+  {
+    "request_id": "WEB-20261209-002",
+    "customer_name": "Hari G.",
+    "customer_phone": "9886848884",
+    "issue_type": "oven",
+    "zip": "560094",
+    "requested_date": "2026-12-09",
+    "requested_slot": "16-18"
+  },
+  {
+    "request_id": "WEB-20261209-045",
+    "customer_name": "Ravi C.",
+    "customer_phone": "9823617158",
+    "issue_type": "water_heater",
+    "zip": "560013",
+    "requested_date": "2026-12-09",
+    "requested_slot": "16-18"
+  },
+  {
+    "request_id": "WEB-20261209-004",
+    "customer_name": "Divya E.",
+    "customer_phone": "9823160265",
+    "issue_type": "dishwasher",
+    "zip": "560002",
+    "requested_date": "2026-12-09",
+    "requested_slot": "16-18"
+  },
+  {
+    "request_id": "WEB-20261209-023",
+    "customer_name": "Sana B.",
+    "customer_phone": "9891890761",
+    "issue_type": "refrigerator",
+    "zip": "560032",
+    "requested_date": "2026-12-09",
+    "requested_slot": "09-11"
+  },
+  {
+    "request_id": "WEB-20261209-019",
+    "customer_name": "Joel F.",
+    "customer_phone": "9871425491",
+    "issue_type": "washer",
+    "zip": "560057",
+    "requested_date": "2026-12-09",
+    "requested_slot": "14-16"
+  },
+  {
+    "request_id": "WEB-20261209-025",
+    "customer_name": "Elan A.",
+    "customer_phone": "9852069571",
+    "issue_type": "dryer",
+    "zip": "560075",
+    "requested_date": "2026-12-09",
+    "requested_slot": "16-18"
+  },
+  {
+    "request_id": "WEB-20261209-017",
+    "customer_name": "Lata D.",
+    "customer_phone": "9844911442",
+    "issue_type": "freezer",
+    "zip": "560063",
+    "requested_date": "2026-12-09",
+    "requested_slot": "16-18"
+  },
+  {
+    "request_id": "WEB-20261209-033",
+    "customer_name": "Nisha F.",
+    "customer_phone": "9871581409",
+    "issue_type": "microwave",
+    "zip": "560030",
+    "requested_date": "2026-12-09",
+    "requested_slot": "09-11"
+  },
+  {
+    "request_id": "WEB-20261209-024",
+    "customer_name": "Tara A.",
+    "customer_phone": "9883343091",
+    "issue_type": "ac",
+    "zip": "560086",
+    "requested_date": "2026-12-09",
+    "requested_slot": "14-16"
+  },
+  {
+    "request_id": "WEB-20261209-008",
+    "customer_name": "Anil F.",
+    "customer_phone": "9858793812",
+    "issue_type": "dishwasher",
+    "zip": "560055",
+    "requested_date": "2026-12-09",
+    "requested_slot": "09-11"
+  },
+  {
+    "request_id": "WEB-20261209-044",
+    "customer_name": "Ravi G.",
+    "customer_phone": "+91 98998 92850",
+    "issue_type": "AC",
+    "zip": "560071",
+    "requested_date": "2026-12-09",
+    "requested_slot": "16-18"
+  },
+  {
+    "request_id": "WEB-20261209-028",
+    "customer_name": "Qadir G.",
+    "customer_phone": "9862399581",
+    "issue_type": "refrigerator",
+    "zip": "560067",
+    "requested_date": "2026-12-09",
+    "requested_slot": "11-13"
+  },
+  {
+    "request_id": "WEB-20261209-030",
+    "customer_name": "Lata F.",
+    "customer_phone": "9813461507",
+    "issue_type": "washer",
+    "zip": "560066",
+    "requested_date": "2026-12-09",
+    "requested_slot": "16-18"
+  },
+  {
+    "request_id": "WEB-20261209-049",
+    "customer_name": "Nisha E.",
+    "customer_phone": "9865637040",
+    "issue_type": "television",
+    "zip": "560008",
+    "requested_date": "2026-12-09",
+    "requested_slot": "09-11"
+  },
+  {
+    "request_id": "WEB-20261209-014",
+    "customer_name": "Ravi G.",
+    "customer_phone": "9899892850",
+    "issue_type": "ac",
+    "zip": "560071",
+    "requested_date": "2026-12-09",
+    "requested_slot": "16-18"
+  },
+  {
+    "request_id": "WEB-20261209-039",
+    "customer_name": "Indu H.",
+    "customer_phone": "9876787065",
+    "issue_type": "ac",
+    "zip": "560037",
+    "requested_date": "2026-12-09",
+    "requested_slot": "16-18"
+  },
+  {
+    "request_id": "WEB-20261209-021",
+    "customer_name": "Indu H.",
+    "customer_phone": "9859677843",
+    "issue_type": "washer",
+    "zip": "560025",
+    "requested_date": "2026-12-09",
+    "requested_slot": "16-18"
+  },
+  {
+    "request_id": "WEB-20261209-026",
+    "customer_name": "Elan D.",
+    "customer_phone": "9873482774",
+    "issue_type": "microwave",
+    "zip": "560017",
+    "requested_date": "2026-12-09",
+    "requested_slot": "14-16"
+  }
+]

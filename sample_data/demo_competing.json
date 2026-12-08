@@ -1,0 +1,20 @@
+[
+  {
+    "request_id": "DEMO-003",
+    "customer_name": "Sunil K.",
+    "customer_phone": "9876500003",
+    "issue_type": "microwave",
+    "zip": "560088",
+    "requested_date": "2026-12-09",
+    "requested_slot": "14-16"
+  },
+  {
+    "request_id": "DEMO-004",
+    "customer_name": "Tanvi R.",
+    "customer_phone": "9876500004",
+    "issue_type": "microwave",
+    "zip": "560089",
+    "requested_date": "2026-12-09",
+    "requested_slot": "14-16"
+  }
+]

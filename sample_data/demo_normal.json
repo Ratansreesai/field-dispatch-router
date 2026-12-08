@@ -1,0 +1,9 @@
+{
+  "request_id": "DEMO-001",
+  "customer_name": "Meera S.",
+  "customer_phone": "9876500001",
+  "issue_type": "refrigerator",
+  "zip": "560012",
+  "requested_date": "2026-12-09",
+  "requested_slot": "09-11"
+}

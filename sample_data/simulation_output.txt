@@ -1,0 +1,67 @@
+request_id        status      tech            reason
+WEB-20261209-020  ASSIGNED    Irfan Shaikh    Skill match, 18 ZIP units away, 0 job(s) already today
+WEB-20261209-016  ASSIGNED    Esha Iyer       Skill match, 19 ZIP units away, 0 job(s) already today
+WEB-20261209-012  ASSIGNED    Hema Pillai     Skill match, 8 ZIP units away, 0 job(s) already today
+WEB-20261209-032  ASSIGNED    Jaya Kumar      Skill match, 23 ZIP units away, 0 job(s) already today
+WEB-20261209-046  UNASSIGNED  -               No technician has the 'water_heater' skill
+WEB-20261209-043  ASSIGNED    Gopal Das       Skill match, 31 ZIP units away, 0 job(s) already today
+WEB-20261209-005  ASSIGNED    Dev Menon       Skill match, 15 ZIP units away, 0 job(s) already today
+WEB-20261209-006  ASSIGNED    Chitra Nair     Skill match, 52 ZIP units away, 0 job(s) already today
+WEB-20261209-009  ASSIGNED    Irfan Shaikh    Skill match, 15 ZIP units away, 1 job(s) already today
+WEB-20261209-015  ASSIGNED    Dev Menon       Skill match, 5 ZIP units away, 1 job(s) already today
+WEB-20261209-050  REJECTED    -               phone must have 10 digits
+WEB-20261209-013  ASSIGNED    Irfan Shaikh    Skill match, 10 ZIP units away, 2 job(s) already today
+WEB-20261209-040  ASSIGNED    Gopal Das       Skill match, 3 ZIP units away, 1 job(s) already today
+WEB-20261209-035  ASSIGNED    Asha Rao        Skill match, 24 ZIP units away, 0 job(s) already today
+WEB-20261209-003  ASSIGNED    Chitra Nair     Skill match, 59 ZIP units away, 1 job(s) already today
+WEB-20261209-027  ASSIGNED    Bilal Khan      Skill match, 8 ZIP units away, 0 job(s) already today
+WEB-20261209-034  ASSIGNED    Dev Menon       Skill match, 53 ZIP units away, 2 job(s) already today
+WEB-20261209-007  MERGED      -               Duplicate of job 6 (same phone, issue and date)
+WEB-20261209-037  ASSIGNED    Dev Menon       Skill match, 25 ZIP units away, 3 job(s) already today
+WEB-20261209-018  ASSIGNED    Hema Pillai     Skill match, 15 ZIP units away, 1 job(s) already today
+WEB-20261209-001  ASSIGNED    Esha Iyer       Skill match, 43 ZIP units away, 1 job(s) already today
+WEB-20261209-041  MERGED      -               Duplicate of job 17 (same phone, issue and date)
+WEB-20261209-011  ASSIGNED    Gopal Das       Preferred slot 09-11 full; booked 11-13 instead. CALL CUSTOMER TO CONFIRM. Skill match, 31 ZIP units away, 2 job(s) already today
+WEB-20261209-048  REJECTED    -               invalid ZIP '56A01' (need 6 digits)
+WEB-20261209-029  UNASSIGNED  -               Nearest free 'ac' technician is 70 ZIP units away (limit 60)
+WEB-20261209-031  UNASSIGNED  -               Nearest free 'ac' technician is 64 ZIP units away (limit 60)
+WEB-20261209-036  ASSIGNED    Esha Iyer       Skill match, 12 ZIP units away, 2 job(s) already today
+WEB-20261209-051  REJECTED    -               requested_date 2026-12-01 is in the past
+WEB-20261209-047  UNASSIGNED  -               Nearest free 'oven' technician is 129 ZIP units away (limit 60)
+WEB-20261209-042  MERGED      -               Duplicate of job 20 (same phone, issue and date)
+WEB-20261209-010  ASSIGNED    Jaya Kumar      Skill match, 28 ZIP units away, 1 job(s) already today
+WEB-20261209-022  ASSIGNED    Chitra Nair     Skill match, 19 ZIP units away, 2 job(s) already today
+WEB-20261209-038  ASSIGNED    Bilal Khan      Skill match, 35 ZIP units away, 1 job(s) already today
+WEB-20261209-002  ASSIGNED    Hema Pillai     Skill match, 24 ZIP units away, 2 job(s) already today
+WEB-20261209-045  UNASSIGNED  -               No technician has the 'water_heater' skill
+WEB-20261209-004  ASSIGNED    Gopal Das       Skill match, 58 ZIP units away, 3 job(s) already today
+WEB-20261209-023  ASSIGNED    Bilal Khan      Skill match, 22 ZIP units away, 2 job(s) already today
+WEB-20261209-019  ASSIGNED    Asha Rao        Skill match, 56 ZIP units away, 1 job(s) already today
+WEB-20261209-025  UNASSIGNED  -               Nearest free 'dryer' technician is 74 ZIP units away (limit 60)
+WEB-20261209-017  ASSIGNED    Bilal Khan      Skill match, 53 ZIP units away, 3 job(s) already today
+WEB-20261209-033  ASSIGNED    Esha Iyer       Preferred slot 09-11 full; booked 14-16 instead. CALL CUSTOMER TO CONFIRM. Skill match, 10 ZIP units away, 3 job(s) already today
+WEB-20261209-024  ASSIGNED    Irfan Shaikh    Preferred slot 14-16 full; booked 11-13 instead. CALL CUSTOMER TO CONFIRM. Skill match, 6 ZIP units away, 3 job(s) already today
+WEB-20261209-008  ASSIGNED    Chitra Nair     Preferred slot 09-11 full; booked 11-13 instead. CALL CUSTOMER TO CONFIRM. Skill match, 35 ZIP units away, 3 job(s) already today
+WEB-20261209-044  UNASSIGNED  -               All 'ac' technicians are fully booked on 2026-12-09
+WEB-20261209-028  ASSIGNED    Hema Pillai     Preferred slot 11-13 full; booked 14-16 instead. CALL CUSTOMER TO CONFIRM. Skill match, 3 ZIP units away, 3 job(s) already today
+WEB-20261209-030  UNASSIGNED  -               Nearest free 'washer' technician is 65 ZIP units away (limit 60)
+WEB-20261209-049  REJECTED    -               unknown issue_type 'television' (we do not service this)
+WEB-20261209-014  MERGED      -               Duplicate of job 44 (same phone, issue and date)
+WEB-20261209-039  UNASSIGNED  -               All 'ac' technicians are fully booked on 2026-12-09
+WEB-20261209-021  ASSIGNED    Asha Rao        Preferred slot 16-18 full; booked 11-13 instead. CALL CUSTOMER TO CONFIRM. Skill match, 24 ZIP units away, 2 job(s) already today
+WEB-20261209-026  UNASSIGNED  -               All 'microwave' technicians are fully booked on 2026-12-09
+
+RECONCILIATION
+  received        51
+  assigned        33
+  unassigned      10
+  merged          4
+  rejected        4
+  balanced        True
+  double_bookings 0
+  open_alerts     10
+  merged -> survivor:
+    WEB-20261209-007 -> job 6 (WEB-20261209-043)
+    WEB-20261209-041 -> job 17 (WEB-20261209-034)
+    WEB-20261209-042 -> job 20 (WEB-20261209-018)
+    WEB-20261209-014 -> job 44 (WEB-20261209-044)
