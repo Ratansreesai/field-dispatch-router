@@ -23,7 +23,7 @@ Every request ends in exactly **one** of four statuses, so the day always balanc
 
 ```powershell
 pip install -r requirements.txt
-python -m pytest -v                       # 23 tests
+python -m pytest -v                       # 24 tests
 python -m scripts.simulate_day            # replay a mock day of 51 requests, print every outcome + counts
 python -m scripts.show_sql                # run sql/reconciliation.sql against the database
 ```
@@ -35,7 +35,7 @@ $env:DISPATCH_TODAY = "2026-12-08"        # demo data is for 2026-12-09; this ke
 python -m uvicorn dispatch.app:app --port 8000
 ```
 
-**Hosted demo:** `render.yaml` deploys this repo to Render's free plan (Dashboard → New → Blueprint → this repo). The free plan sleeps when idle (first visit takes about 30 s), and its database is wiped on every restart, so it starts empty: send the demo requests to the hosted URL to fill it.
+**Hosted demo:** `render.yaml` deploys this repo to Render's free plan (Dashboard → New → Blueprint → this repo). The free plan sleeps when idle (first visit takes about 30 s), and its database is wiped on every restart, so `DISPATCH_PRELOAD` reloads the 51-request mock day each time it starts (33 assigned, 10 waiting for the manager, 4 merged, 4 rejected).
 
 | URL | What it is |
 |---|---|
@@ -75,7 +75,7 @@ scripts/simulate_day.py        replays the day and prints every outcome
 scripts/race_demo.py           two simultaneous HTTP requests for one technician
 scripts/show_sql.py            prints sql/reconciliation.sql results
 sample_data/              requests_2026-12-09.json (51 requests), demo_*.json, simulation_output.txt
-tests/test_router.py      23 tests
+tests/test_router.py      24 tests
 docs/Pilot_Pack.pdf       two-page Pilot Pack (workflow, metric, frontline guide)
 render.yaml               Render blueprint for the hosted demo
 ```
@@ -175,7 +175,7 @@ FAILED tests/test_router.py::test_two_simultaneous_requests_for_one_technician
 **Verified by:** `test_two_simultaneous_requests_for_one_technician`, which fails on `BEGIN` and passes on `BEGIN IMMEDIATE` (re-run 20 times, 20/20). At ~50 requests a day, serialising writes costs nothing.
 
 ## Testing summary
-`python -m pytest -v` → **23 passed**: nearest-technician choice, both tie-break levels, no-skill and out-of-area hand-off with alert, slot fallback, simultaneous requests (threads), DB-level double-book refusal, merge with survivor link and phone normalisation, 6 rejection reasons, replay idempotency, leading-zero ZIP kept as text, manager assign, manager blocked by double booking or leave, release back to the queue, sick technician (cannot be marked off while holding a job, then skipped by the router), the full 51-request day balancing, and the HTTP flow end to end.
+`python -m pytest -v` → **24 passed**: nearest-technician choice, both tie-break levels, no-skill and out-of-area hand-off with alert, slot fallback, simultaneous requests (threads), DB-level double-book refusal, merge with survivor link and phone normalisation, 6 rejection reasons, replay idempotency, leading-zero ZIP kept as text, manager assign, manager blocked by double booking or leave, release back to the queue, sick technician (cannot be marked off while holding a job, then skipped by the router), the full 51-request day balancing, the HTTP flow end to end, and the hosted demo preloading the mock day once.
 
 ## Data and privacy
 All names, phone numbers and ZIP codes are invented. No real business data was used.

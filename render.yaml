@@ -12,3 +12,5 @@ services:
         value: "3.13.5"
       - key: DISPATCH_TODAY        # demo data is for 2026-12-09; keeps it "tomorrow" on any real date
         value: "2026-12-08"
+      - key: DISPATCH_PRELOAD      # load the 51-request mock day on start (the free plan's disk is wiped on restart)
+        value: sample_data/requests_2026-12-09.json

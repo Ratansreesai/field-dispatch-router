@@ -6,9 +6,11 @@ Docs: http://127.0.0.1:8000/docs     Manager screen: http://127.0.0.1:8000/manag
 from __future__ import annotations
 
 import html
+import json
 import os
 from contextlib import asynccontextmanager
 from datetime import date
+from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import HTMLResponse
@@ -19,6 +21,16 @@ from . import db, router
 @asynccontextmanager
 async def lifespan(_app):
     db.init_db()
+    # Hosted demo: Render wipes the database on every restart, so refill it from the mock day.
+    preload = os.environ.get("DISPATCH_PRELOAD")
+    if preload:
+        conn = db.connect()
+        try:
+            if conn.execute("SELECT COUNT(*) FROM jobs").fetchone()[0] == 0:
+                for r in json.loads(Path(preload).read_text(encoding="utf-8")):
+                    router.route_request(conn, r, today=_today())
+        finally:
+            conn.close()
     yield
 
 

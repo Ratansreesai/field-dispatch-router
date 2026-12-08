@@ -241,3 +241,14 @@ def test_webhook_end_to_end(conn, monkeypatch):
         assert 'href="/manager"' in home and "2 received" in home
         assert "Jobs: UNASSIGNED (0)" in client.get("/view/jobs?status=unassigned").text
         assert "2 received = 2 assigned" in client.get("/view/reconciliation").text
+
+
+def test_preload_fills_empty_db_once(conn, monkeypatch):
+    from fastapi.testclient import TestClient
+    from dispatch.app import app
+    monkeypatch.setenv("DISPATCH_TODAY", "2026-12-08")
+    monkeypatch.setenv("DISPATCH_PRELOAD", "sample_data/requests_2026-12-09.json")
+    for _ in range(2):                                   # a second start must not load it again
+        with TestClient(app) as client:
+            rec = client.get("/reconciliation").json()
+    assert (rec["received"], rec["assigned"], rec["unassigned"]) == (51, 33, 10)
