@@ -1,6 +1,6 @@
 # Field Dispatch Router (Simpo.ai FDE assignment, Option 2)
 
-**Pilot Pack:** [docs/Pilot_Pack.pdf](docs/Pilot_Pack.pdf) · **Video:** _add your Loom/YouTube link here_
+**Pilot Pack:** [docs/Pilot_Pack.pdf](docs/Pilot_Pack.pdf)
 
 An appliance repair business gets about 50 web requests a day. Today a manager reads each one, checks a Google Sheet of skills, looks at 10 calendars, and phones a technician. By then another job may already have taken the slot.
 
